@@ -1,0 +1,22 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    display: flex;
+    height: 100vh;
+    
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#screen{
+    height: 400px;
+    width: 1050px;
+    background-color: aqua;
+}
+
+.white-text{
+    font-family: sans-serif;
+    color: wheat;
+}
