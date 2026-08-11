@@ -56,7 +56,7 @@ let onGround = true;
 
 //Cactus
 const cactus_y = dino_y + 20;
-const cactus_x_0 = width - 50;
+const cactus_x_0 = width + 60;
 let cactus_x = cactus_x_0;
 const cactus_width = dino_width;
 const cactus_height = dino_height;
@@ -200,7 +200,7 @@ function update(dt) {
         bg_x = 0;
     }
 
-    if (cactus_x <= 0)
+    if (cactus_x <= -60)
     {
         cactus_x = cactus_x_0;
         score += 100;
